@@ -1,0 +1,66 @@
+# Node.js artifacts
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+
+# Temporary files
+tmp/
+*.tmp
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.iml
+
+# Build artifacts
+dist/
+build/
+
+# Docker artifacts
+*.dockerignore
+docker-compose.override.yml
+
+# Git files (if nested)
+.git/
+
+# Tests and coverage
+tests/
+coverage/
+
+# Coverage reports
+.lcov
+
+# Database data (local dev)
+data/
+*.db
+
+# Kafka logs/data (if local)
+kafka-data/
+
+# Volume logs/data (if local)
+volume_data/
+
+# Protos generated files (regenerate on build)
+proto/*_pb.js
+proto/*_grpc_pb.js
+
+# Miscellaneous
+*.bak
+*.old
